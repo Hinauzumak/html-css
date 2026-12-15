@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes em CSS</title>
+    <style>
+        body {
+            font-family: 'Work Sans', Arial, Helvetica, sans-serif;
+            /*
+             medidas absolutas
+            cm, mm, in, px, pt, pc
+
+            medidas relativas
+            em, ex, rem, vw, vh, % 
+            16px geralmente = 1em 
+            */
+
+
+            font-size: 1em;
+            /*
+            font-weight: normal;
+            font-style: normal;*/
+
+            /*lighter normal bold bolder*/
+        }
+        h1 {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: bolder;
+            font-size: 3em;
+            font-style: italic;
+            /* shorthand font
+
+            -font-style ->font-weight -> font-size -> 
+            font-family
+
+             font-family: 'Work Sans', sans-serif;
+            font-weight: bolder;
+            font-size: 3em;
+            font-style: italic;
+            */
+            font: italic bolder 3em 'WorkSans', sans-serif;
+        }
+        h2 {
+            font: bold 2em 'Work Sans';
+        }
+
+</style>
+</head>
+
+<body>
+    <h1>Trabalhando com fontes</h1>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita minus deleniti, reiciendis libero veritatis distinctio quia, facere pariatur obcaecati dolore impedit exercitationem similique itaque animi commodi sit, non ipsam mollitia!</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo ad sed iusto ab aliquam corrupti repudiandae error voluptatum iste. Magni numquam voluptatem minus ab accusamus quidem obcaecati cupiditate, illum dolorum!</p>
+    <h2>Subtítulo do exercício</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, ad? Deleniti laborum quasi sit, quia ipsa nulla distinctio libero error debitis dicta nesciunt dignissimos consequuntur id, velit quo possimus expedita?</p>
+</html>
